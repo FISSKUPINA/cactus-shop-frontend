@@ -1,0 +1,53 @@
+<section class="auth">
+  <h1>{{ 'AUTH.REGISTER_TITLE' | translate }}</h1>
+
+  <form (ngSubmit)="submit()" #f="ngForm" novalidate>
+    <label>
+      {{ 'AUTH.FIRST_NAME' | translate }}
+      <input type="text" name="firstName" [(ngModel)]="model.firstName" required />
+    </label>
+
+    <label>
+      {{ 'AUTH.LAST_NAME' | translate }}
+      <input type="text" name="lastName" [(ngModel)]="model.lastName" required />
+    </label>
+
+    <label>
+      {{ 'AUTH.EMAIL' | translate }}
+      <input type="email" name="email" [(ngModel)]="model.email" required />
+    </label>
+
+    <label>
+      {{ 'AUTH.PHONE' | translate }}
+      <input type="tel" name="phone" [(ngModel)]="model.phone" />
+    </label>
+
+    <label>
+      {{ 'AUTH.ADDRESS' | translate }}
+      <input type="text" name="address" [(ngModel)]="model.address" />
+    </label>
+
+    <label>
+      {{ 'AUTH.PASSWORD' | translate }}
+      <input type="password" name="password" [(ngModel)]="model.password" required minlength="8" />
+    </label>
+
+    <label>
+      {{ 'AUTH.PASSWORD_CONFIRM' | translate }}
+      <input type="password" name="passwordConfirm" [(ngModel)]="model.passwordConfirm" required />
+    </label>
+
+    @if (errorKey) {
+      <p class="error">{{ errorKey | translate }}</p>
+    }
+
+    <button type="submit" [disabled]="loading || f.invalid">
+      {{ 'AUTH.REGISTER_BTN' | translate }}
+    </button>
+
+    <p class="switch">
+      {{ 'AUTH.HAVE_ACCOUNT' | translate }}
+      <a routerLink="/login">{{ 'AUTH.LOGIN_LINK' | translate }}</a>
+    </p>
+  </form>
+</section>

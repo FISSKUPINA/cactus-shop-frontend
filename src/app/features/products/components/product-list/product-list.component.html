@@ -81,7 +81,9 @@
           <article class="card">
             <img [src]="product.imageUrl" [alt]="product.name" class="card-image" />
             <div class="card-body">
-              <h3>{{ product.name }}</h3>
+              <h3>
+                <a [routerLink]="['/products', product.id]">{{ product.name }}</a>
+              </h3>
               <p class="brand">{{ product.brand }}</p>
               <p class="desc">{{ product.shortDescription }}</p>
               <div class="meta">

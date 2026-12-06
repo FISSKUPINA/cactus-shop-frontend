@@ -1,0 +1,32 @@
+<section class="auth">
+  <h1>{{ 'AUTH.LOGIN_TITLE' | translate }}</h1>
+
+  @if (justRegistered) {
+    <p class="success">{{ 'AUTH.REGISTER_SUCCESS' | translate }}</p>
+  }
+
+  <form (ngSubmit)="submit()" #f="ngForm" novalidate>
+    <label>
+      {{ 'AUTH.EMAIL' | translate }}
+      <input type="email" name="email" [(ngModel)]="model.email" required />
+    </label>
+
+    <label>
+      {{ 'AUTH.PASSWORD' | translate }}
+      <input type="password" name="password" [(ngModel)]="model.password" required />
+    </label>
+
+    @if (errorKey) {
+      <p class="error">{{ errorKey | translate }}</p>
+    }
+
+    <button type="submit" [disabled]="loading || f.invalid">
+      {{ 'AUTH.LOGIN_BTN' | translate }}
+    </button>
+
+    <p class="switch">
+      {{ 'AUTH.NO_ACCOUNT' | translate }}
+      <a routerLink="/register">{{ 'AUTH.REGISTER_LINK' | translate }}</a>
+    </p>
+  </form>
+</section>

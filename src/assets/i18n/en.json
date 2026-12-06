@@ -21,7 +21,8 @@
   },
   "LANG": {
     "SL": "Slovenščina",
-    "EN": "English"
+    "EN": "English",
+    "SWITCH": "Switch language"
   },
   "PRODUCTS": {
     "TITLE": "Our cacti",
@@ -48,6 +49,37 @@
     "NO_RESULTS": "No products match your filters.",
     "PREV": "Previous",
     "NEXT": "Next",
-    "PAGE": "Page {{current}} of {{total}}"
+    "PAGE": "Page {{current}} of {{total}}",
+    "BACK": "Back to products",
+    "WARRANTY": "Warranty",
+    "OFFICIAL_URL": "Official page",
+    "OFFICIAL_URL_LINK": "Open official page",
+    "NOT_FOUND": "Product not found."
+  },
+  "AUTH": {
+    "REGISTER_TITLE": "Register",
+    "LOGIN_TITLE": "Login",
+    "FIRST_NAME": "First name",
+    "LAST_NAME": "Last name",
+    "EMAIL": "Email",
+    "PHONE": "Phone",
+    "ADDRESS": "Address",
+    "PASSWORD": "Password",
+    "PASSWORD_CONFIRM": "Confirm password",
+    "REGISTER_BTN": "Register",
+    "LOGIN_BTN": "Login",
+    "HAVE_ACCOUNT": "Already have an account?",
+    "NO_ACCOUNT": "Don't have an account?",
+    "LOGIN_LINK": "Login",
+    "REGISTER_LINK": "Register",
+    "EMAIL_TAKEN": "Email is already registered.",
+    "INVALID_CREDENTIALS": "Invalid email or password.",
+    "PASSWORDS_MISMATCH": "Passwords do not match.",
+    "PASSWORD_TOO_SHORT": "Password must be at least 8 characters.",
+    "REGISTER_FAILED": "Registration failed.",
+    "LOGIN_FAILED": "Login failed.",
+    "REGISTER_SUCCESS": "Registration successful. You can now log in.",
+    "NOT_LOGGED_IN": "You are not logged in.",
+    "USER_NOT_FOUND": "User not found."
   }
 }

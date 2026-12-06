@@ -1,0 +1,49 @@
+<section class="product-detail">
+  @if (product) {
+    <a routerLink="/products" class="back">← {{ 'PRODUCTS.BACK' | translate }}</a>
+
+    <div class="layout">
+      <div class="image">
+        <img [src]="product.imageUrl" [alt]="product.name" />
+      </div>
+
+      <div class="info">
+        <h1>{{ product.name }}</h1>
+        <p class="brand">{{ product.brand }} · {{ product.category }}</p>
+
+        <p class="price">{{ product.price | currency:'EUR' }}</p>
+
+        <p class="stock" [class.out]="product.stock === 0">
+          @if (product.stock > 0) {
+            {{ 'PRODUCTS.IN_STOCK' | translate }} ({{ product.stock }})
+          } @else {
+            {{ 'PRODUCTS.OUT_OF_STOCK' | translate }}
+          }
+        </p>
+
+        <p class="long-desc">{{ product.longDescription }}</p>
+
+        <dl class="specs">
+          <dt>{{ 'PRODUCTS.SUPPLIER' | translate }}</dt>
+          <dd>{{ product.supplier }}</dd>
+
+          <dt>{{ 'PRODUCTS.WARRANTY' | translate }}</dt>
+          <dd>{{ product.warranty }}</dd>
+
+          <dt>{{ 'PRODUCTS.OFFICIAL_URL' | translate }}</dt>
+          <dd>
+            <a [href]="product.officialUrl" target="_blank" rel="noopener">
+              {{ 'PRODUCTS.OFFICIAL_URL_LINK' | translate }}
+            </a>
+          </dd>
+        </dl>
+
+        <button class="add-btn" type="button" [disabled]="product.stock === 0">
+          {{ 'PRODUCTS.ADD_TO_CART' | translate }}
+        </button>
+      </div>
+    </div>
+  } @else {
+    <p class="not-found">{{ 'PRODUCTS.NOT_FOUND' | translate }}</p>
+  }
+</section>

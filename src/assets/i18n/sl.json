@@ -21,7 +21,8 @@
   },
   "LANG": {
     "SL": "Slovenščina",
-    "EN": "English"
+    "EN": "English",
+    "SWITCH": "Preklopi jezik"
   },
   "PRODUCTS": {
     "TITLE": "Naši kaktusi",
@@ -48,6 +49,37 @@
     "NO_RESULTS": "Ni izdelkov, ki bi ustrezali filtrom.",
     "PREV": "Prejšnja",
     "NEXT": "Naslednja",
-    "PAGE": "Stran {{current}} od {{total}}"
+    "PAGE": "Stran {{current}} od {{total}}",
+    "BACK": "Nazaj na izdelke",
+    "WARRANTY": "Garancija",
+    "OFFICIAL_URL": "Uradna stran",
+    "OFFICIAL_URL_LINK": "Odpri uradno stran",
+    "NOT_FOUND": "Izdelek ne obstaja."
+  },
+  "AUTH": {
+    "REGISTER_TITLE": "Registracija",
+    "LOGIN_TITLE": "Prijava",
+    "FIRST_NAME": "Ime",
+    "LAST_NAME": "Priimek",
+    "EMAIL": "E-pošta",
+    "PHONE": "Telefon",
+    "ADDRESS": "Naslov",
+    "PASSWORD": "Geslo",
+    "PASSWORD_CONFIRM": "Potrditev gesla",
+    "REGISTER_BTN": "Registriraj se",
+    "LOGIN_BTN": "Prijavi se",
+    "HAVE_ACCOUNT": "Že imaš račun?",
+    "NO_ACCOUNT": "Še nimaš računa?",
+    "LOGIN_LINK": "Prijava",
+    "REGISTER_LINK": "Registracija",
+    "EMAIL_TAKEN": "E-pošta je že registrirana.",
+    "INVALID_CREDENTIALS": "Napačna e-pošta ali geslo.",
+    "PASSWORDS_MISMATCH": "Gesli se ne ujemata.",
+    "PASSWORD_TOO_SHORT": "Geslo mora imeti vsaj 8 znakov.",
+    "REGISTER_FAILED": "Registracija ni uspela.",
+    "LOGIN_FAILED": "Prijava ni uspela.",
+    "REGISTER_SUCCESS": "Registracija uspešna. Zdaj se lahko prijaviš.",
+    "NOT_LOGGED_IN": "Niste prijavljeni.",
+    "USER_NOT_FOUND": "Uporabnik ne obstaja."
   }
 }

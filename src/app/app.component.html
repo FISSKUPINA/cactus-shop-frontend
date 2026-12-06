@@ -2,18 +2,31 @@
 
 <header class="header">
   <h1 class="logo">{{ 'APP.TITLE' | translate }}</h1>
-  <div class="lang-switch">
-    <button
-      (click)="languageService.setLanguage('sl')"
-      [class.active]="languageService.getCurrent() === 'sl'"
-      type="button">
-      🇸🇮 {{ 'LANG.SL' | translate }}
+
+  <div class="header-right">
+    <nav class="nav">
+  <a routerLink="/products">{{ 'NAV.PRODUCTS' | translate }}</a>
+
+  @if (auth.currentUser()) {
+    <span class="welcome">{{ auth.currentUser()?.firstName }}</span>
+    <button type="button" class="logout" (click)="logout()">
+      {{ 'NAV.LOGOUT' | translate }}
     </button>
+  } @else {
+    <a routerLink="/login">{{ 'NAV.LOGIN' | translate }}</a>
+  }
+</nav>
+
     <button
-      (click)="languageService.setLanguage('en')"
-      [class.active]="languageService.getCurrent() === 'en'"
-      type="button">
-      🇬🇧 {{ 'LANG.EN' | translate }}
+      type="button"
+      class="lang-toggle"
+      (click)="toggleLanguage()"
+      [attr.aria-label]="'LANG.SWITCH' | translate">
+      @if (languageService.getCurrent() === 'sl') {
+        🇸🇮 {{ 'LANG.SL' | translate }}
+      } @else {
+        🇬🇧 {{ 'LANG.EN' | translate }}
+      }
     </button>
   </div>
 </header>
