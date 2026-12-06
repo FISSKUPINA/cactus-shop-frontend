@@ -5,13 +5,21 @@
     "FOOTER": "© 2026 Trgovina s kaktusi. Vse pravice pridržane."
   },
   "HOME": {
-    "HERO_TITLE": "Kaktusi za vsak dom",
+    "EYEBROW": "Neposredno iz rastlinjaka",
+    "HERO_TITLE": "Pustite, da vas očara puščavska lepota",
     "HERO_SUBTITLE": "Odkrijte našo zbirko odpornih in lepih kaktusov. Dostava po vsej Sloveniji.",
-    "CTA": "Poglej izdelke",
-    "IMAGE_ALT": "Kaktus v loncu"
+    "CTA": "Odkrijte svojo kaktusko zgodbo",
+    "IMAGE_ALT": "Kaktus v loncu",
+    "FEATURE_1_TITLE": "Rojeni za trde pogoje",
+    "FEATURE_1_TEXT": "Skrbno izbrani kaktusi, ki uspevajo tudi, ko pozabite na zalivanje.",
+    "FEATURE_2_TITLE": "Dostavljeni do vaših vrat",
+    "FEATURE_2_TEXT": "Hitra dostava po vsej Sloveniji v 2–3 delovnih dneh.",
+    "FEATURE_3_TITLE": "Vzgojeni z ljubeznijo",
+    "FEATURE_3_TEXT": "Vsak kaktus je zapakiran s skrbjo in kančkom puščavske magije."
   },
   "NAV": {
-    "PRODUCTS": "Izdelki",
+    "HOME": "Naslovna",
+    "PRODUCTS": "Ponudba",
     "CART": "Košarica",
     "LOGIN": "Prijava",
     "REGISTER": "Registracija",

@@ -5,17 +5,18 @@
 
   <div class="header-right">
     <nav class="nav">
-  <a routerLink="/products">{{ 'NAV.PRODUCTS' | translate }}</a>
+      <a routerLink="/">{{ 'NAV.HOME' | translate }}</a>
+      <a routerLink="/products">{{ 'NAV.PRODUCTS' | translate }}</a>
 
-  @if (auth.currentUser()) {
-    <span class="welcome">{{ auth.currentUser()?.firstName }}</span>
-    <button type="button" class="logout" (click)="logout()">
-      {{ 'NAV.LOGOUT' | translate }}
-    </button>
-  } @else {
-    <a routerLink="/login">{{ 'NAV.LOGIN' | translate }}</a>
-  }
-</nav>
+      @if (auth.currentUser()) {
+        <span class="welcome">{{ auth.currentUser()?.firstName }}</span>
+        <button type="button" class="logout" (click)="logout()">
+          {{ 'NAV.LOGOUT' | translate }}
+        </button>
+      } @else {
+        <a routerLink="/login">{{ 'NAV.LOGIN' | translate }}</a>
+      }
+    </nav>
 
     <button
       type="button"
@@ -32,17 +33,6 @@
 </header>
 
 <main id="main">
-  <section class="hero">
-    <div class="hero-content">
-      <h2>{{ 'HOME.HERO_TITLE' | translate }}</h2>
-      <p>{{ 'HOME.HERO_SUBTITLE' | translate }}</p>
-      <button class="cta" type="button">{{ 'HOME.CTA' | translate }}</button>
-    </div>
-    <div class="hero-image">
-      <img src="assets/cactus-hero.jpg" alt="{{ 'HOME.IMAGE_ALT' | translate }}" />
-    </div>
-  </section>
-
   <router-outlet></router-outlet>
 </main>
 

@@ -5,13 +5,21 @@
     "FOOTER": "© 2026 Cactus Shop. All rights reserved."
   },
   "HOME": {
-    "HERO_TITLE": "Cacti for every home",
+    "EYEBROW": "Straight from the greenhouse",
+    "HERO_TITLE": "Let the desert beauty captivate you",
     "HERO_SUBTITLE": "Discover our collection of resilient and beautiful cacti. Delivery across Slovenia.",
-    "CTA": "Browse products",
-    "IMAGE_ALT": "Cactus in a pot"
+    "CTA": "Discover your cactus story",
+    "IMAGE_ALT": "Cactus in a pot",
+    "FEATURE_1_TITLE": "Born for tough conditions",
+    "FEATURE_1_TEXT": "Carefully selected cacti that thrive even when you forget to water them.",
+    "FEATURE_2_TITLE": "Delivered to your door",
+    "FEATURE_2_TEXT": "Fast delivery across Slovenia in 2–3 business days.",
+    "FEATURE_3_TITLE": "Grown with love",
+    "FEATURE_3_TEXT": "Every cactus is packed with care and a touch of desert magic."
   },
   "NAV": {
-    "PRODUCTS": "Products",
+    "HOME": "Home",
+    "PRODUCTS": "Shop",
     "CART": "Cart",
     "LOGIN": "Login",
     "REGISTER": "Register",
