@@ -22,5 +22,32 @@
   "LANG": {
     "SL": "Slovenščina",
     "EN": "English"
+  },
+  "PRODUCTS": {
+    "TITLE": "Our cacti",
+    "IN_STOCK": "In stock",
+    "OUT_OF_STOCK": "Out of stock",
+    "ADD_TO_CART": "Add to cart",
+    "FILTERS": "Filters",
+    "SEARCH": "Search",
+    "BRAND": "Brand",
+    "SUPPLIER": "Supplier",
+    "CATEGORY": "Category",
+    "ALL": "All",
+    "IN_STOCK_ONLY": "In stock only",
+    "MIN_PRICE": "Min price",
+    "MAX_PRICE": "Max price",
+    "RESET": "Reset filters",
+    "RESULTS": "Results: {{count}}",
+    "SORT": "Sort",
+    "SORT_DEFAULT": "Default",
+    "SORT_NAME_ASC": "Name (A–Z)",
+    "SORT_NAME_DESC": "Name (Z–A)",
+    "SORT_PRICE_ASC": "Price (ascending)",
+    "SORT_PRICE_DESC": "Price (descending)",
+    "NO_RESULTS": "No products match your filters.",
+    "PREV": "Previous",
+    "NEXT": "Next",
+    "PAGE": "Page {{current}} of {{total}}"
   }
 }

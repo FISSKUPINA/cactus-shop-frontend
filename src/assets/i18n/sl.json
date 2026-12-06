@@ -22,5 +22,32 @@
   "LANG": {
     "SL": "Slovenščina",
     "EN": "English"
+  },
+  "PRODUCTS": {
+    "TITLE": "Naši kaktusi",
+    "IN_STOCK": "Na zalogi",
+    "OUT_OF_STOCK": "Ni na zalogi",
+    "ADD_TO_CART": "Dodaj v košarico",
+    "FILTERS": "Filtri",
+    "SEARCH": "Iskanje",
+    "BRAND": "Znamka",
+    "SUPPLIER": "Dobavitelj",
+    "CATEGORY": "Kategorija",
+    "ALL": "Vse",
+    "IN_STOCK_ONLY": "Samo na zalogi",
+    "MIN_PRICE": "Min. cena",
+    "MAX_PRICE": "Maks. cena",
+    "RESET": "Počisti filtre",
+    "RESULTS": "Rezultatov: {{count}}",
+    "SORT": "Razvrsti",
+    "SORT_DEFAULT": "Privzeto",
+    "SORT_NAME_ASC": "Naziv (A–Ž)",
+    "SORT_NAME_DESC": "Naziv (Ž–A)",
+    "SORT_PRICE_ASC": "Cena (naraščajoče)",
+    "SORT_PRICE_DESC": "Cena (padajoče)",
+    "NO_RESULTS": "Ni izdelkov, ki bi ustrezali filtrom.",
+    "PREV": "Prejšnja",
+    "NEXT": "Naslednja",
+    "PAGE": "Stran {{current}} od {{total}}"
   }
 }

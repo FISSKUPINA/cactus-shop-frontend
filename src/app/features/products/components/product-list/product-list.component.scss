@@ -1,0 +1,236 @@
+.product-list {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #2e7d32;
+  }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filters {
+  background: #f7faf7;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  height: fit-content;
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    color: #2e7d32;
+  }
+
+  label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+    gap: 0.3rem;
+    color: #4a5a4a;
+  }
+
+  input, select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+
+  .checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .price-range {
+  display: flex;
+  gap: 0.5rem;
+
+  label {
+    flex: 1;
+    min-width: 0; // prepreči, da bi input presegel širino
+  }
+
+  input {
+    width: 100%;
+    box-sizing: border-box; // padding in border se štejeta v širino
+  }
+}
+
+  .reset {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    border: 1px solid #c62828;
+    color: #c62828;
+    background: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:hover {
+      background: #fdecea;
+    }
+  }
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: #4a5a4a;
+
+  label {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  select {
+    padding: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.card-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1; // da se razteza do dna kartice
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .brand {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7a6b;
+  }
+
+  .desc {
+    margin: 0.3rem 0 0.6rem;
+    font-size: 0.9rem;
+    color: #4a5a4a;
+    flex: 1; // opis se razteza, da potisne meta in gumb na dno
+  }
+
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    margin-top: auto; // potisne meta na dno (pred gumbom)
+
+    .price {
+      font-weight: 700;
+      color: #2e7d32;
+    }
+
+    .stock {
+      font-size: 0.8rem;
+      color: #2e7d32;
+
+      &.out {
+        color: #c62828;
+      }
+    }
+  }
+
+  .add-btn {
+    padding: 0.6rem 1rem;
+    background: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover:not(:disabled) {
+      background: #256428;
+    }
+
+    &:disabled {
+      background: #bdbdbd;
+      cursor: not-allowed;
+    }
+  }
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #6b7a6b;
+  padding: 2rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+
+  button {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+      background: #f0f7f0;
+    }
+  }
+}

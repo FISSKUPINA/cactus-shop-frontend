@@ -1,0 +1,118 @@
+<section class="product-list">
+  <h2>{{ 'PRODUCTS.TITLE' | translate }}</h2>
+
+  <div class="layout">
+    <aside class="filters">
+      <h3>{{ 'PRODUCTS.FILTERS' | translate }}</h3>
+
+      <label>
+        {{ 'PRODUCTS.SEARCH' | translate }}
+        <input type="text" [(ngModel)]="filters.search" (change)="applyFilters()" />
+      </label>
+
+      <label>
+        {{ 'PRODUCTS.BRAND' | translate }}
+        <select [(ngModel)]="filters.brand" (change)="applyFilters()">
+          <option value="">{{ 'PRODUCTS.ALL' | translate }}</option>
+          @for (b of brands; track b) {
+            <option [value]="b">{{ b }}</option>
+          }
+        </select>
+      </label>
+
+      <label>
+        {{ 'PRODUCTS.SUPPLIER' | translate }}
+        <select [(ngModel)]="filters.supplier" (change)="applyFilters()">
+          <option value="">{{ 'PRODUCTS.ALL' | translate }}</option>
+          @for (s of suppliers; track s) {
+            <option [value]="s">{{ s }}</option>
+          }
+        </select>
+      </label>
+
+      <label>
+        {{ 'PRODUCTS.CATEGORY' | translate }}
+        <select [(ngModel)]="filters.category" (change)="applyFilters()">
+          <option value="">{{ 'PRODUCTS.ALL' | translate }}</option>
+          @for (c of categories; track c) {
+            <option [value]="c">{{ c }}</option>
+          }
+        </select>
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" [(ngModel)]="filters.inStockOnly" (change)="applyFilters()" />
+        {{ 'PRODUCTS.IN_STOCK_ONLY' | translate }}
+      </label>
+
+      <div class="price-range">
+        <label>
+          {{ 'PRODUCTS.MIN_PRICE' | translate }}
+          <input type="number" [(ngModel)]="filters.minPrice" (change)="applyFilters()" min="0" />
+        </label>
+        <label>
+          {{ 'PRODUCTS.MAX_PRICE' | translate }}
+          <input type="number" [(ngModel)]="filters.maxPrice" (change)="applyFilters()" min="0" />
+        </label>
+      </div>
+
+      <button type="button" class="reset" (click)="resetFilters()">
+        {{ 'PRODUCTS.RESET' | translate }}
+      </button>
+    </aside>
+
+    <div class="content">
+      <div class="toolbar">
+        <span>{{ 'PRODUCTS.RESULTS' | translate: { count: total } }}</span>
+        <label>
+          {{ 'PRODUCTS.SORT' | translate }}
+          <select [(ngModel)]="filters.sort" (change)="applyFilters()">
+            <option value="">{{ 'PRODUCTS.SORT_DEFAULT' | translate }}</option>
+            <option value="name-asc">{{ 'PRODUCTS.SORT_NAME_ASC' | translate }}</option>
+            <option value="name-desc">{{ 'PRODUCTS.SORT_NAME_DESC' | translate }}</option>
+            <option value="price-asc">{{ 'PRODUCTS.SORT_PRICE_ASC' | translate }}</option>
+            <option value="price-desc">{{ 'PRODUCTS.SORT_PRICE_DESC' | translate }}</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid">
+        @for (product of products; track product.id) {
+          <article class="card">
+            <img [src]="product.imageUrl" [alt]="product.name" class="card-image" />
+            <div class="card-body">
+              <h3>{{ product.name }}</h3>
+              <p class="brand">{{ product.brand }}</p>
+              <p class="desc">{{ product.shortDescription }}</p>
+              <div class="meta">
+                <span class="price">{{ product.price | currency:'EUR' }}</span>
+                <span class="stock" [class.out]="product.stock === 0">
+                  @if (product.stock > 0) {
+                    {{ 'PRODUCTS.IN_STOCK' | translate }} ({{ product.stock }})
+                  } @else {
+                    {{ 'PRODUCTS.OUT_OF_STOCK' | translate }}
+                  }
+                </span>
+              </div>
+              <button class="add-btn" type="button" [disabled]="product.stock === 0">
+                {{ 'PRODUCTS.ADD_TO_CART' | translate }}
+              </button>
+            </div>
+          </article>
+        } @empty {
+          <p class="empty">{{ 'PRODUCTS.NO_RESULTS' | translate }}</p>
+        }
+      </div>
+
+      <div class="pagination">
+        <button type="button" (click)="goToPage(page - 1)" [disabled]="page <= 1">
+          ← {{ 'PRODUCTS.PREV' | translate }}
+        </button>
+        <span>{{ 'PRODUCTS.PAGE' | translate: { current: page, total: totalPages } }}</span>
+        <button type="button" (click)="goToPage(page + 1)" [disabled]="page >= totalPages">
+          {{ 'PRODUCTS.NEXT' | translate }} →
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
