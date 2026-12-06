@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "Trgovina s kaktusi",
+    "SKIP_TO_CONTENT": "Preskoči na vsebino",
+    "FOOTER": "© 2026 Trgovina s kaktusi. Vse pravice pridržane."
+  },
+  "HOME": {
+    "HERO_TITLE": "Kaktusi za vsak dom",
+    "HERO_SUBTITLE": "Odkrijte našo zbirko odpornih in lepih kaktusov. Dostava po vsej Sloveniji.",
+    "CTA": "Poglej izdelke",
+    "IMAGE_ALT": "Kaktus v loncu"
+  },
+  "NAV": {
+    "PRODUCTS": "Izdelki",
+    "CART": "Košarica",
+    "LOGIN": "Prijava",
+    "REGISTER": "Registracija",
+    "PROFILE": "Profil",
+    "ORDERS": "Moja naročila",
+    "LOGOUT": "Odjava"
+  },
+  "LANG": {
+    "SL": "Slovenščina",
+    "EN": "English"
+  }
+}

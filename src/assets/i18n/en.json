@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "Cactus Shop",
+    "SKIP_TO_CONTENT": "Skip to content",
+    "FOOTER": "© 2026 Cactus Shop. All rights reserved."
+  },
+  "HOME": {
+    "HERO_TITLE": "Cacti for every home",
+    "HERO_SUBTITLE": "Discover our collection of resilient and beautiful cacti. Delivery across Slovenia.",
+    "CTA": "Browse products",
+    "IMAGE_ALT": "Cactus in a pot"
+  },
+  "NAV": {
+    "PRODUCTS": "Products",
+    "CART": "Cart",
+    "LOGIN": "Login",
+    "REGISTER": "Register",
+    "PROFILE": "Profile",
+    "ORDERS": "My Orders",
+    "LOGOUT": "Logout"
+  },
+  "LANG": {
+    "SL": "Slovenščina",
+    "EN": "English"
+  }
+}
